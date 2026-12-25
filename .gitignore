@@ -1,0 +1,16 @@
+# Raw media & rendered outputs (too large for Git)
+projects/*/raw-videos/
+projects/*/style-reference/
+projects/*/edit/
+projects/*/export/
+
+# Keep template folder structure
+!projects/_template/
+!projects/_template/**
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+*.pyc
