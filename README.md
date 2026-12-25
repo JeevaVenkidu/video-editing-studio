@@ -120,4 +120,47 @@ Open this workspace in your AI editor and tell the agent:
 ### Step 4: Review & Iterate
 - The final video will be exported to `projects/my-trip-2026/export/`.
 - Intermediate files and session notes (`project.md`) stay inside `projects/my-trip-2026/edit/` so your raw footage is never modified and other projects are never affected.
+
+---
+
+## 5. Sample Prompts & AI Agent Integration
+
+### How to Integrate with Your AI Editor
+1. **Open the root folder** (`video-editing-studio/`) in Antigravity, Claude Code, Cursor, or another AI coding agent. Keeping `.agents/skills/` at the workspace root lets the agent automatically load FFmpeg, HyperFrames, Whisper, and Edge TTS workflows.
+2. **Add your media** to `projects/<project-name>/raw-videos/` (and an optional reference clip to `style-reference/`).
+3. **Use the prompts below** in your agent chat—start with a creation prompt, review the output in `export/`, and follow up with iteration prompts.
+
+### Step-by-Step Sample Prompts
+
+**1. Start a New Reel / Short (9:16)**
+```text
+Work in projects/my-trip-2026/.
+Inspect the clips in raw-videos/ and create a 30-second vertical Reel (1080x1920, 30fps).
+- Pick the best moments, trim dead air, and add smooth cuts.
+- Keep original audio balanced with subtle background fades.
+- Add a clean animated intro title using HyperFrames: "Summer Trip 2026".
+- Export the final MP4 to export/final.mp4.
+```
+
+**2. Match a Style Reference**
+```text
+Work in projects/my-trip-2026/.
+Analyze the video in style-reference/ for pacing, aspect ratio, color tone, and title style.
+Edit the clips in raw-videos/ to match that style, save intermediate notes in edit/project.md, and export to export/final.mp4.
+```
+
+**3. Add AI Voiceover & Captions (Edge TTS + Whisper)**
+```text
+In projects/my-trip-2026/, generate a natural Edge TTS voiceover from this script:
+"Three days in the mountains—no signal, just trails and sunrise."
+Transcribe the voiceover with Whisper, burn clean word-level captions at the bottom, and mix it over the video clips in raw-videos/. Export to export/captioned.mp4.
+```
+
+**4. Iterate on the Edit**
+```text
+Update projects/my-trip-2026/:
+- Make the intro 2 seconds faster and boost contrast slightly.
+- Change the title text to "Mountain Escape".
+- Re-export to export/final_v2.mp4 without modifying raw-videos/.
+```
 # video-editing-studio
