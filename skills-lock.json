@@ -140,6 +140,13 @@
       "source": "heygen-com/hyperframes",
       "sourceType": "github"
     },
+    "taste": {
+      "commit": "e77b99ca205fba5e822fa65c9080696392a7bfc9",
+      "computedHash": "1bf653a733818889be7a08e6f4b1b7fb46dd48c0c23e0e4065a84826bddb0d19",
+      "skillPath": "plugins/ai-editor/skills/taste/SKILL.md",
+      "source": "nextwork-projects/ai-video-editor-cooked",
+      "sourceType": "github"
+    },
     "technical-video-script": {
       "commit": "2b1c9c90204bf3feafff44060962861984aa8a9a",
       "computedHash": "9f40b19dc2af07f784b5bcbc6754830939bb97538f2ebee50945f7b5cdd1361b",
